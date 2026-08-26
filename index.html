@@ -53,13 +53,20 @@
 
         <div class="hero-bg" data-speed="0.8">
             <!-- O vídeo substitui a tag img -->
-            <video autoplay loop muted playsinline class="hero-video">
-                <source src="video/mist-video.mp4" type="video/mp4">
+            <!-- <video autoplay loop muted playsinline class="hero-video"> -->
+                <!-- <source src="video/mist-video-2.mp4" type="video/mp4"> -->
                 <!-- Você pode adicionar um WebM como alternativa para carregar mais rápido no Chrome/Firefox -->
                 <!-- <source src="caminho/para/seu/video.webm" type="video/webm"> -->
 
                 <!-- Fallback: se o navegador não suportar o vídeo, ele mostra a foto original -->
-                <img src="img/profile-gilliano/img_1.jpeg" alt="Tattoo Studio">
+                <!-- <img src="img/profile-gilliano/img_1.jpeg" alt="Tattoo Studio"> -->
+            <!-- </video> -->
+
+            <video autoplay loop muted playsinline preload="auto" poster="img/profile-gilliano/img_1.jpeg">
+            <!-- Adicione o formato WebM primeiro para melhor performance no Chrome/Firefox -->
+            <!-- <source src="caminho/para/seu-video.webm" type="video/webm"> -->
+            <source src="video/mist-video-web.mp4" type="video/mp4">
+            <!-- Seu navegador não suporta a exibição deste vídeo. -->
             </video>
 
             <!-- A overlay continua aqui para manter o sombreamento escuro sobre o vídeo e destacar os textos -->

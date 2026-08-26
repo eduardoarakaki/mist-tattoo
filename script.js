@@ -134,16 +134,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
 
-    // Fix autoplay muted
-    document.addEventListener("DOMContentLoaded", function() {
-        var video = document.querySelector("video");
-        if (video) {
-            video.muted = true;
-            video.defaultMuted = true;
-            video.play().catch(function(error) {
-                console.log("Autoplay bloqueado pelo Chrome: ", error);
-            })
-        }
+    // Fix autoplay video
+    document.addEventListener('DOMContentLoaded', () => {
+    const video = document.querySelector('video');
+    if (video) {
+        video.muted = true; // Garante que está mudo via código
+        video.play().catch(error => {
+        console.log('Erro ao tentar executar o vídeo automaticamente:', error);
+        });
+    }
     });
 
 });
